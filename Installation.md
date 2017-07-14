@@ -16,5 +16,9 @@ Tutorial : https://conda.io/docs/using/envs.html#use-environment-from-file
 
 ### 3)Run main.py from the root directory with the command `python /pathtoroot/main.py`
 
-# Congratulations! The Software is running!
+### If their are issues please start an issue so we can fix the bugs!
+
+# Congratulations the Software is installed!
+
+
 
